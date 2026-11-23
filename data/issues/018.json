@@ -1,0 +1,314 @@
+{
+ "no": 18,
+ "week": "2026-W48",
+ "date": "2026-11-23",
+ "range": [
+  "2026-11-17",
+  "2026-11-23"
+ ],
+ "intro": "Unite Tokyo 把 Unity 7、ECS for All 和 Unity CLI 摆上了台面；GTA 6 首日 37.9 亿美元刷新所有娱乐品类纪录。但对我们更有用的是另一个小数字——Steam 新账号审核已经排到 47 天。",
+ "sections": [
+  {
+   "key": "unity",
+   "title": "🎮 Unity 官方与引擎",
+   "items": [
+    {
+     "id": "b495effea050",
+     "title": "Unite Tokyo 2026 Keynote recap: Built for the speed of your ideas",
+     "url": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
+     "source": "unity.com",
+     "published": "2026-11-17",
+     "comment": "Unite Tokyo 2026 主题演讲的官方回顾：Unity 7、「ECS for All」、新的 Unity CLI，外加 Synty 并购和 Unity Fellowship。想知道明年引擎往哪走、现在要不要开始碰 ECS，读这一篇比看二手解读省时间。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Unity's $500,000 Giveaway ...and They Just Bought Synty!",
+       "url": "https://www.youtube.com/watch?v=rYYO9StLWrg",
+       "source": "YouTube · Gamefromscratch"
+      },
+      {
+       "title": "2027 will be the BEST year for Unity! (and $500,000 for indie devs!)",
+       "url": "https://www.youtube.com/watch?v=nhx0FqRDSjM",
+       "source": "YouTube · Code Monkey"
+      }
+     ]
+    },
+    {
+     "id": "390002bc775c",
+     "title": "New Unity Editor Software Terms changes Nov 17 2026",
+     "url": "https://discussions.unity.com/t/new-unity-editor-software-terms-changes-nov-17-2026/1742352",
+     "source": "discussions.unity.com",
+     "published": "2026-11-20",
+     "comment": "11 月 17 日生效的编辑器条款改动，论坛贴了 2.8「并发使用与副本」的原文——没买浮动许可的情况下，编辑器可以装在一台主力机和一台副机上。双机开发或准备换电脑的，先对一下自己这条是否合规。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "c0227105a309",
+     "title": "Build Unity projects in Docker with the new Unity Editor base image - Beta now available!",
+     "url": "https://discussions.unity.com/t/build-unity-projects-in-docker-with-the-new-unity-editor-base-image-beta-now-available/1742375",
+     "source": "discussions.unity.com",
+     "published": "2026-11-20",
+     "comment": "Unity 6.7 起 Headless Editor 能在 Linux Docker 容器里跑，官方 unity/editor-base 镜像已在 Docker Hub 公测。自己搭 CI 打包的人不用再维护那套来路不明的野生 Dockerfile 了。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "5f55829e4673",
+     "title": "Profile Analyzer 1.5.0 released",
+     "url": "https://discussions.unity.com/t/profile-analyzer-1-5-0-released/1742367",
+     "source": "discussions.unity.com",
+     "published": "2026-11-20",
+     "comment": "Profile Analyzer 1.5.0 发布，最低支持版本抬到 Unity 6.0，其余是修复。还停在 2022 LTS 的项目要留意这道版本门槛。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "🤖 AI × 游戏开发",
+   "items": [
+    {
+     "id": "364ff6cabb94",
+     "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+     "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+     "source": "complexdiscovery.com",
+     "published": "2026-11-17",
+     "comment": "哈佛的研究说，编码 agent 普及之后瓶颈不再是写代码，而是代码评审（HN 331 分、467 条评论）。如果你也在靠 Claude Code 一天产出几千行，这条提醒的是把时间预算从「写」挪到「读和验」。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "111448173a82",
+     "title": "Four Themes From the AI and Games Conference 2026 | 20/11/26",
+     "url": "https://www.aiandgames.com/p/four-themes-from-the-ai-and-games",
+     "source": "aiandgames.com",
+     "published": "2026-11-20",
+     "comment": "AI and Games 大会结束一周后，主办方沉淀出的四条主线，比现场速记有嚼头。另见团队自己的播客复盘。",
+     "daily": true,
+     "also": [
+      {
+       "title": "#10 - Reflecting on the 2026 AI and Games Conference",
+       "url": "https://www.aiandgames.com/p/10-reflecting-on-the-2026-ai-and",
+       "source": "aiandgames.com"
+      }
+     ]
+    },
+    {
+     "id": "f41bb64f1f71",
+     "title": "My thoughts on AI Game Dev and the future of this channel.",
+     "url": "https://www.youtube.com/watch?v=XX99tMlUcZw",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-11-21",
+     "comment": "Code Monkey 公开讲他怎么看 AI 做游戏，以及频道接下来怎么走。一个靠 Unity 教程吃饭的人被迫重新定位，这件事本身比他的观点更值得琢磨。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "2c130790b9d3",
+     "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+     "url": "https://huggingface.co/blog/rumble-2-flash",
+     "source": "huggingface.co",
+     "published": "2026-11-18",
+     "comment": "Rumble-2-Flash，开源 0.5B 语音模型，覆盖 40 多种语言。这个体积可以直接塞进本地流程做配音原型和多语言试听，临时素材不用再去买 TTS 额度。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "🛠 工具与开源",
+   "items": [
+    {
+     "id": "807dc1c196b2",
+     "title": "danielwh2/sprite-stacking：Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+     "url": "https://github.com/danielwh2/sprite-stacking",
+     "source": "github.com",
+     "published": "2026-11-20",
+     "comment": "把四个方向的像素图变成可旋转伪 3D sprite 的 agent skill（sprite stacking），Claude Code、Codex、Cursor、Gemini CLI 都能挂，上线一周 470 星。2D 项目想要「假 3D」转向又不想做真模型的，这是最省力的一条路。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b07cde8a8893",
+     "title": "Mesh2Motion - FREE Mixamo Keeps Getting Better!",
+     "url": "https://www.youtube.com/watch?v=-rGUpkXwlgo",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-11-21",
+     "comment": "Mesh2Motion 的最新进展——免费的 Mixamo 替代品，给模型自动绑骨再套动画。Mixamo 已经多年没动静，有个还在持续更新的免费选项值得先收进书签。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "418ff6adb7a9",
+     "title": "NKZ Retopia: Draw Your Topology, Let Blender Build the Quads",
+     "url": "https://www.blendernation.com/2026/11/22/nkz-retopia-draw-your-topology-let-blender-build-the-quads/",
+     "source": "blendernation.com",
+     "published": "2026-11-22",
+     "comment": "NKZ Retopia：在雕刻体表面手画走线，插件沿曲面生成排布均匀的四边面。手动重拓扑最磨人的那段被压掉了。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "d79d5110ae5e",
+     "title": "HueAtlas Lite: free palette atlas texturing for low-poly game kits",
+     "url": "https://www.blendernation.com/2026/11/22/hueatlas-lite-free-palette-atlas-texturing-for-low-poly-game-kits/",
+     "source": "blendernation.com",
+     "published": "2026-11-22",
+     "comment": "HueAtlas Lite（免费 GPL）用一个材质加一张小调色板贴图覆盖整套低模组件。风格化低多边形项目这么做能共用材质合批，移动端尤其划算。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "469cd742b606",
+     "title": "R.I.P ArtStation Marketplace",
+     "url": "https://www.youtube.com/watch?v=d7lAmnQ-5WE",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-11-19",
+     "comment": "ArtStation 的素材市场走到头了。素材库挂在上面、或者在那儿卖东西的，现在就把授权文件和购买/销售记录导出来，别等关门那天再找。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "007d1df5e5e5",
+     "title": "Godot Foundation welcomes Manus as Platinum Sponsor",
+     "url": "https://godotengine.org/article/partners_manus_sponsorship_2026_announcement/",
+     "source": "godotengine.org",
+     "published": "2026-11-17",
+     "comment": "Manus 成了 Godot Foundation 的白金赞助商，官方公告里还直接让 Manus 讲 AI 如何降低开发门槛，社区并不买账。开源引擎的钱从哪来、能拿谁的钱，这类争论今后只会更多；另见 Gamefromscratch 的解读。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Godot’s Controversial New Sponsor: What is Manus AI?",
+       "url": "https://www.youtube.com/watch?v=KovtksOxdaw",
+       "source": "YouTube · Gamefromscratch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📊 独游与市场",
+   "items": [
+    {
+     "id": "1ed8820f2f5d",
+     "title": "3 New Tools: The Steam Queue, A Steam Page Checker, and how to make A Steam Page",
+     "url": "https://howtomarketagame.com/2026/11/19/3-new-steam-tools/?utm_source=rss&utm_medium=rss&utm_campaign=3-new-steam-tools",
+     "source": "howtomarketagame.com",
+     "published": "2026-11-19",
+     "comment": "三件马上用得上的事：新 Steamworks 账号审核当前排队 47 天、一个 Steam 页面自检工具、一份页面搭建指南。准备发页面或 demo 的，先把这 47 天加进排期再谈发行日期。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "dd38c5dbec14",
+     "title": "How Queen’s Domain brutalized its way to 250k sales...",
+     "url": "https://newsletter.gamediscover.co/p/how-queens-domain-brutalized-its",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-11-20",
+     "comment": "Queen's Domain 卖到 25 万份的复盘。这类单款拆解比泛泛的「如何做营销」实在，重点看它的标签、定价和曝光节奏是怎么对上的。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "e98448b1c67b",
+     "title": "Examining PC game trends: beyond the Steam tag!",
+     "url": "https://newsletter.gamediscover.co/p/examining-pc-game-trends-beyond-the",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-11-17",
+     "comment": "GameDiscoverCo 演示了一种不靠 Steam 标签挖新兴趋势的方法。选题阶段多一个看数据的角度，别只盯着热门 tag 跟风。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "683130621861",
+     "title": "How the EU's Digital Fairness Act will impact game design, and why it hits European indies particularly hard",
+     "url": "https://www.gamesindustry.biz/how-the-eus-digital-fairness-act-will-impact-game-design-and-why-it-hits-european-indies-particularly-hard",
+     "source": "gamesindustry.biz",
+     "published": "2026-11-20",
+     "comment": "欧盟数字公平法案草案会怎么改游戏设计（货币化、留存机制那一类），文章专门讲了为什么欧洲中小团队挨得最重。做内购或带活动系统的，在草案阶段搞清楚比上线后返工便宜得多。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "621dc04a2c7f",
+     "title": "GTA 6 hits $3.79 billion in its first day on sale, becoming \"the biggest entertainment launch in history\"",
+     "url": "https://www.gamesindustry.biz/gta-6-hits-379-billion-in-its-first-day-on-sale-becoming-the-biggest-entertainment-launch-in-history",
+     "source": "gamesindustry.biz",
+     "published": "2026-11-20",
+     "comment": "GTA 6 首日 37.9 亿美元，史上最大娱乐发行。对我们有用的不是这个数字，而是 Sensor Tower 估的 2450 万份首日销量会把年底的玩家时间和钱包抽干——11 月底到 12 月发小体量新游要重新掂量档期；另见「第一个十亿美元游戏可能也是最后一个」那笔成本账。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Grand Theft Auto 6 smashes estimates with $3.79 billion on day one",
+       "url": "https://www.thegamebusiness.com/p/grand-theft-auto-6-smashes-estimates",
+       "source": "thegamebusiness.com"
+      },
+      {
+       "title": "Sensor Tower estimates GTA 6 generated $2.36bn in pre-order and launch-day sales",
+       "url": "https://www.gamesindustry.biz/sensor-tower-estimates-gta-6-generated-236bn-in-pre-order-and-launch-day-sales",
+       "source": "gamesindustry.biz"
+      },
+      {
+       "title": "GTA 6: the first billion-dollar game may also be the last | Opinion",
+       "url": "https://www.gamesindustry.biz/gta-6-the-first-billion-dollar-game-may-also-be-the-last",
+       "source": "gamesindustry.biz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "deep",
+   "title": "📝 技术长文",
+   "items": [
+    {
+     "id": "7f45279baef7",
+     "title": "How I made a custom game engine for Satelital",
+     "url": "https://spectralorbit.com/blog/satelital_game_engine",
+     "source": "spectralorbit.com",
+     "published": "2026-11-18",
+     "comment": "Satelital 作者写他为什么自己写引擎、具体写了哪些部分。一份真实的自研取舍清单，比「该不该造轮子」的空对空争论有用。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "372835122dd5",
+     "title": "Making Games in Go: Entity Component System (ECS)",
+     "url": "https://threedots.tech/post/making-games-in-go-ecs/",
+     "source": "threedots.tech",
+     "published": "2026-11-17",
+     "comment": "用 Go 从零实现 ECS 的长文。脱开 Unity 的封装把数据布局和系统调度看一遍，回头读 Entities 的代码会顺很多。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "raw": 206,
+  "drop_ledger_url": 5,
+  "drop_ledger_title": 7,
+  "merge_url": 0,
+  "merge_title": 3,
+  "kept": 191,
+  "out_of_window": 1288,
+  "excluded": 2,
+  "source_capped": 76,
+  "trimmed": 0,
+  "candidates": 115,
+  "failed_sources": [
+   "reddit r/Unity3D: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/Unity3D/top/.rss?t=week&limit=25",
+   "reddit r/gamedev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/gamedev/top/.rss?t=week&limit=25",
+   "reddit r/IndieDev: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/IndieDev/top/.rss?t=week&limit=25"
+  ],
+  "picked": 21,
+  "bad_id": 0,
+  "dup_pick": 0,
+  "source_capped_pick": 1
+ },
+ "generated_at": "2026-11-23T10:25:21+08:00"
+}

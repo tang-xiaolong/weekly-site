@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 017 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/017.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/017.html</guid><pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate><description>Unity 本周两手都冲着独立开发者：收了 Synty、放出 5 万美元不占股的赠金；但最该花时间的是那份 1,430 个 Steam demo 的对照数据——demo 的评测数预测首发体量，demo 的分数预测口碑，两件事互不相关。
+<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 018 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/018.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/018.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>Unite Tokyo 把 Unity 7、ECS for All 和 Unity CLI 摆上了台面；GTA 6 首日 37.9 亿美元刷新所有娱乐品类纪录。但对我们更有用的是另一个小数字——Steam 新账号审核已经排到 47 天。
+🎮 Unity 官方与引擎
+· Unite Tokyo 2026 Keynote recap: Built for the speed of your ideas
+· New Unity Editor Software Terms changes Nov 17 2026
+· Build Unity projects in Docker with the new Unity Editor base image - Beta now available!
+· Profile Analyzer 1.5.0 released
+🤖 AI × 游戏开发
+· Harvard researchers find AI coding agents shifted the bottleneck to code review
+· Four Themes From the AI and Games Conference 2026 | 20/11/26
+· My thoughts on AI Game Dev and the future of this channel.
+· Rumble-2-Flash: an open 0.5B speech model for 40+ languages
+🛠 工具与开源
+· danielwh2/sprite-stacking：Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.
+· Mesh2Motion - FREE Mixamo Keeps Getting Better!
+· NKZ Retopia: Draw Your Topology, Let Blender Build the Quads
+· HueAtlas Lite: free palette atlas texturing for low-poly game kits
+· R.I.P ArtStation Marketplace
+· Godot Foundation welcomes Manus as Platinum Sponsor
+📊 独游与市场
+· 3 New Tools: The Steam Queue, A Steam Page Checker, and how to make A Steam Page
+· How Queen’s Domain brutalized its way to 250k sales...
+· Examining PC game trends: beyond the Steam tag!
+· How the EU&#x27;s Digital Fairness Act will impact game design, and why it hits European indies particularly hard
+· GTA 6 hits $3.79 billion in its first day on sale, becoming &quot;the biggest entertainment launch in history&quot;
+📝 技术长文
+· How I made a custom game engine for Satelital
+· Making Games in Go: Entity Component System (ECS)</description></item><item><title>游戏开发周刊 第 017 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/017.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/017.html</guid><pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate><description>Unity 本周两手都冲着独立开发者：收了 Synty、放出 5 万美元不占股的赠金；但最该花时间的是那份 1,430 个 Steam demo 的对照数据——demo 的评测数预测首发体量，demo 的分数预测口碑，两件事互不相关。
 🎮 Unity 官方与引擎
 · Synty Studios Joins Unity, Bringing Artist-Made Assets to Unity Spark
 · Unity launches $50,000 grant for indie developers with no equity or repayment
