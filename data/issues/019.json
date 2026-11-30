@@ -1,0 +1,369 @@
+{
+ "no": 19,
+ "week": "2026-W49",
+ "date": "2026-11-30",
+ "range": [
+  "2026-11-24",
+  "2026-11-30"
+ ],
+ "intro": "本期最该动手的是 Unity CLI 那条：coding agent 现在能直接搜 Asset Store、从整包里单取 prefab、调 60+ AI 模型补缺素材，找资源这一步终于能并进 agent 循环。另外 Simon Willison 那篇「让模型写代码画图比用专用图像模型更好使」值得单独试一轮。",
+ "sections": [
+  {
+   "key": "unity",
+   "title": "🎮 Unity 官方与引擎",
+   "items": [
+    {
+     "id": "b12a6d48a34b",
+     "title": "Access Asset Store and AI Generators using the Unity CLI",
+     "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
+     "source": "unity.com",
+     "published": "2026-11-23",
+     "comment": "Unity CLI 现在能让 coding agent 搜 Asset Store、从整包里只拉出单个 prefab，还能调 60+ AI 模型现生缺的资产。对用 Claude Code 做开发的人，这是官方给出的「找素材也走 agent」的通道，省掉手动点编辑器导入那一环。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Unity & Unreal Just Changed How You Get Game Assets!",
+       "url": "https://www.youtube.com/watch?v=iiVKFBH46nk",
+       "source": "YouTube · Gamefromscratch"
+      },
+      {
+       "title": "Why AI Skills are a GAME CHANGER for your Assets!",
+       "url": "https://www.youtube.com/watch?v=uxMTXmWcF48",
+       "source": "YouTube · Code Monkey"
+      },
+      {
+       "title": "Asset Store access is now in the Unity CLI",
+       "url": "https://discussions.unity.com/t/asset-store-access-is-now-in-the-unity-cli/1742644",
+       "source": "discussions.unity.com"
+      }
+     ]
+    },
+    {
+     "id": "bfd8ac79c46b",
+     "title": "NanoGeo 2.3: GPU-driven virtualized geometry for Unity 6 (HDRP and URP), free Windows demo",
+     "url": "https://discussions.unity.com/t/nanogeo-2-3-gpu-driven-virtualized-geometry-for-unity-6-hdrp-and-urp-free-windows-demo/1742841",
+     "source": "discussions.unity.com",
+     "published": "2026-11-27",
+     "comment": "NanoGeo 2.3 是 GPU 驱动的虚拟化几何方案，Unity 6 的 HDRP 与 URP 都支持，页面底部直接给了 Windows demo。想在 Unity 里拿到 Nanite 那种高模吞吐又不打算换引擎的，先跑 demo 再决定要不要接。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "ae0f324da6fc",
+     "title": "Multiplayer Play Mode 3.0 Regression",
+     "url": "https://discussions.unity.com/t/multiplayer-play-mode-3-0-regression/1742877",
+     "source": "discussions.unity.com",
+     "published": "2026-11-28",
+     "comment": "Multiplayer Play Mode 将在 Unity 7.1 移除，7000 Alpha 22 升级后面板会直接弹警告，3.0 本身还带回归。现在靠 MPPM 做多人本地联调的，提前确认官方指的替代方案，别等升级那天才发现多端调试没了。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "1e6405e4e18b",
+     "title": "CORTAO for URP (ambient occlusion, supports pc vr also)",
+     "url": "https://discussions.unity.com/t/cortao-for-urp-ambient-occlusion-supports-pc-vr-also/1742856",
+     "source": "discussions.unity.com",
+     "published": "2026-11-27",
+     "comment": "废弃多年的 Amplify Occlusion 终于有免费替代：CORTAO 支持 URP，PC VR 也能用，要求 Unity 6.7+。帖子里附了调试视图可以先看效果再接进项目。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "e85622845326",
+     "title": "Tearing through reality: The tech behind Hyper Visor on XREAL AURA",
+     "url": "https://unity.com/blog/hyper-visor-xreal-aura-physics-scenes",
+     "source": "unity.com",
+     "published": "2026-11-23",
+     "comment": "Owlchemy Labs 讲 Hyper Visor 怎么用多个 Unity physics scene 加一条能量流，把玩法、菜单和暂停统一在同一套物理规则里。不做 XR 也值得看——多 physics scene 这招对「UI 也要有物理反馈」的设计很有参考价值。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "🤖 AI × 游戏开发",
+   "items": [
+    {
+     "id": "d3f22cc89198",
+     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "source": "simonwillison.net",
+     "published": "2026-11-28",
+     "comment": "Simon Willison 观察到 2026 下半年的前沿模型在「用代码产图」上反而强过专用图像模型：让它输出可执行的绘图代码比丢给 image model 更可控、可改、可复现。做图标、示意图、程序化 2D 素材的，这条会直接改掉你现在的生图习惯。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "bef645ce953f",
+     "title": "nexu-io/opengame：The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+     "url": "https://github.com/nexu-io/opengame",
+     "source": "github.com",
+     "published": "2026-11-25",
+     "comment": "opengame 把 20 多个 coding agent（Claude Code、Codex 等）包成一条做游戏的流水线，带 100 多个可 remix 的样例，能直发微信小游戏、抖音、TikTok、itch.io。它是 web 小游戏方向，不是 Unity 的替代品；值得看的是它怎么把生成—试玩—发布串成闭环。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b4a92c7cdb0f",
+     "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+     "url": "https://sessiongraph.ai/",
+     "source": "sessiongraph.ai",
+     "published": "2026-11-27",
+     "comment": "把本地所有 coding agent 会话拉成一张可交互的图，看清哪条分支从哪儿分出去、各自改了什么。session 一多就记不清跑过哪些尝试的，比翻日志目录省事（HN 80 分）。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "f113b3a5d2f6",
+     "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+     "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+     "source": "latent.space",
+     "published": "2026-11-25",
+     "comment": "OpenAI 的 Thariq 拿自己的格斗游戏当演示，现场改一块石头的大小，论点是「软件便宜到能批量产出」和「花时间把一件事做到手感对」并不互斥。对一人团队是条有用的分界线：哪些该让 agent 批量铺，哪些必须自己手调。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "608dee4acf7b",
+     "title": "How Epic Is Rebuilding Game Development for AI",
+     "url": "https://naavik.co/ai-gaming/how-epic-is-rebuilding-game-development-for-ai/",
+     "source": "naavik.co",
+     "published": "2026-11-24",
+     "comment": "Epic 把一个 Disney 合作项目延期、让团队整体转 AI-first 流程（Bloomberg 消息），naavik 顺着拆了组织层面都动了什么。大厂把 AI 当流程改造来推，小团队正好借它分辨哪些环节是真省时间、哪些只是把工作重新排了一遍。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "d5ed732b37ed",
+     "title": "How to do AI Game Dev the RIGHT way!",
+     "url": "https://www.youtube.com/watch?v=EzE785vq01o",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-11-24",
+     "comment": "从 Unity 开发者角度讲 AI 辅助的用法和边界，比纯 demo 视频实在的地方是它也谈了哪些活交给 AI 反而更慢。",
+     "daily": false,
+     "also": [
+      {
+       "title": "The SECRET to making AWESOME Games with AI!",
+       "url": "https://www.youtube.com/watch?v=HneWznyXsSo",
+       "source": "YouTube · Code Monkey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "🛠 工具与开源",
+   "items": [
+    {
+     "id": "c207484994d0",
+     "title": "Release candidate: Godot 4.8 RC 1",
+     "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-1/",
+     "source": "godotengine.org",
+     "published": "2026-11-27",
+     "comment": "Godot 4.8 进 RC 1，正式版临近。这是功能冻结后最后的公开试错窗口，手上有 Godot 工具链或跨引擎原型的，现在报的问题还赶得上正式版。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "14ea05ffa107",
+     "title": "erkamyaman/rea-games：Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+     "url": "https://github.com/erkamyaman/rea-games",
+     "source": "github.com",
+     "published": "2026-11-25",
+     "comment": "逆向一个游戏、在别的引擎（web / Rust / Godot）重建，再逐帧比对证明玩法一致，行为规格落成开放的 GAME.md 格式，★536 的本周新仓。对多数人来说真正有价值的不是逆向，而是「把玩法写成可机器验证的规格」这个思路——拿来给自己的游戏做回归测试同样成立。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "381b662acb75",
+     "title": "EF Tools: 21 free browser-based tools for Blender artists",
+     "url": "https://www.blendernation.com/2026/11/29/ef-tools-21-free-browser-based-tools-for-blender-artists/",
+     "source": "blendernation.com",
+     "published": "2026-11-29",
+     "comment": "EF Tools 是 21 个纯跑在浏览器里的 3D 小工具，不用注册、文件不上传本地处理。临时要转格式、处理贴图的时候，省掉装插件那一步。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "83780b4f2cdb",
+     "title": "Create Expressive 2D Face Animations In Blender With Ease",
+     "url": "https://80.lv/articles/create-expressive-2d-face-animations-in-blender-with-ease/",
+     "source": "80.lv",
+     "published": "2026-11-27",
+     "comment": "SouthernShotty 放出的免费 Blender 工具，做 2D 表情动画不需要先绑定骨骼。做风格化角色面部的，前期 rig 成本直接砍掉。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "33f2093de763",
+     "title": "Grab the Best Black Friday Deals on 3D Tools, Assets & Courses",
+     "url": "https://80.lv/articles/grab-the-best-black-friday-deals-on-3d-tools-assets-courses/",
+     "source": "80.lv",
+     "published": "2026-11-27",
+     "comment": "80.lv 汇总的黑五 / 网络周折扣，覆盖 Fab、Unity Asset Store、Adobe、Reallusion、Marmoset、RizomUV、Rebelway 等，多数促销到 12 月 2 日。要补插件或课程的，这周是窗口。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Huge Cyber Weekend Savings for Game Devs! (Up to 90% Off)",
+       "url": "https://www.youtube.com/watch?v=uAB6fWJSCVc",
+       "source": "YouTube · Gamefromscratch"
+      },
+      {
+       "title": "CG Cookie Cyber Sale: Inner Circle, CORE and Superhive courses",
+       "url": "https://www.blendernation.com/2026/11/29/cg-cookie-cyber-sale-inner-circle-core-and-superhive-courses/",
+       "source": "blendernation.com"
+      },
+      {
+       "title": "Vertex Wizards Cyber Sale: 35% off Barcane, Dewmancy, Realistic Glass Shader 2 and the scan libraries",
+       "url": "https://www.blendernation.com/2026/11/28/vertex-wizards-cyber-sale-35-off-barcane-dewmancy-realistic-glass-shader-2-and-the-scan-libraries/",
+       "source": "blendernation.com"
+      }
+     ]
+    },
+    {
+     "id": "6ed3c2c4dfe9",
+     "title": "Breakdown: Designing Large-Scale Soviet-Era Architectural System for VR Game",
+     "url": "https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/",
+     "source": "80.lv",
+     "published": "2026-11-27",
+     "comment": "Stanislav Petrushin 拆了苏联时期砖混住宅楼的完整做法：模块化拼装、可进入的室内、灯光与氛围，还带 VR 下的优化手段。做大体量可探索建筑的，模块划分那段可以直接照抄。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📊 独游与市场",
+   "items": [
+    {
+     "id": "b90d17e91c75",
+     "title": "\"This was unlike anything else we've ever seen before\" - but GTA 6's success is limited by the console install base, and its future rests on PC",
+     "url": "https://www.gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc",
+     "source": "gamesindustry.biz",
+     "published": "2026-11-26",
+     "comment": "GTA 6 首日 3250 万份、37.9 亿美元收入，但 gamesindustry 的判断是它已经撞上主机装机量天花板，后劲全押在 PC 版上。要排发行档期的人可以反推：PC 版落地前后那几周是重灾区，现在就该把这个窗口算进去。",
+     "daily": false,
+     "also": [
+      {
+       "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
+       "url": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
+       "source": "gamesindustry.biz"
+      },
+      {
+       "title": "No disc, no problem: GTA 6 is the biggest physical game launch since 2019",
+       "url": "https://www.thegamebusiness.com/p/no-disc-no-problem-gta-6-is-the-biggest",
+       "source": "thegamebusiness.com"
+      },
+      {
+       "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
+       "url": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
+       "source": "gamesindustry.biz"
+      }
+     ]
+    },
+    {
+     "id": "ede472903d2e",
+     "title": "How do Steam fans think about playing - and switching - co-op games?",
+     "url": "https://newsletter.gamediscover.co/p/how-do-steam-fans-think-about-playing",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-11-24",
+     "comment": "GameDiscoverCo 做了份问卷，问 Steam 玩家怎么挑合作游戏、什么情况下会从一款换到另一款。做联机或合作品类的，这是少见的玩家侧一手数据，比盯畅销榜有用。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "9a00c916588f",
+     "title": "European studios are moving focus from ‘oversaturated’ mobile market to PC, says EGDF",
+     "url": "https://mobilegamer.biz/european-studios-are-moving-focus-from-oversaturated-mobile-market-to-pc-says-egdf/",
+     "source": "mobilegamer.biz",
+     "published": "2026-11-25",
+     "comment": "EGDF 说欧洲工作室正从「过饱和」的手游市场转向 PC，而整体员工数这些年其实没怎么降。等于说明年 Steam 上会多出一批有正规产能的竞品，定位和差异化比去年更要紧。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "99115e276b28",
+     "title": "Steam Marketing EXPERT on how to find SUCCESS in 2027!",
+     "url": "https://www.youtube.com/watch?v=9ssyQx2jz5M",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-11-25",
+     "comment": "请 Steam 营销从业者聊 2027 年怎么拿到曝光，谈的是当下的愿望单积累和曝光机制，不是几年前那套打法。准备明后年上线的可以当一次信息刷新。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "3641d94c73d1",
+     "title": "What Went Wrong at Fortis Games?",
+     "url": "https://naavik.co/weekly-digest/what-went-wrong-at-fortis-games/",
+     "source": "naavik.co",
+     "published": "2026-11-22",
+     "comment": "Fortis Games 关门、400 多人失业，直接原因是母公司 Las Vegas Sands 停止注资，而六天前它刚关掉第一个软启动项目。naavik 复盘了资金节奏和产品节奏怎么互相拖垮——拿外部资金做长周期项目的，这是一份具体的风险清单。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "deep",
+   "title": "📝 技术长文",
+   "items": [
+    {
+     "id": "97657cb2ace9",
+     "title": "Designing for a Sense of Mystery and Wonder (2021)",
+     "url": "https://blog.runevision.com/2021/02/designing-for-sense-of-mystery-and.html",
+     "source": "blog.runevision.com",
+     "published": "2026-11-25",
+     "comment": "Rune Skovbo Johansen（Eye of the Temple 作者）2021 年的长文，拆「神秘感」与「惊奇感」是怎么被设计出来的，而不是靠藏东西不给玩家看。做探索类游戏的，这篇讲的是机制层面怎么留白。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "0d7c3c07aafd",
+     "title": "I ported my Vulkan game engine to macOS in one day",
+     "url": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+     "source": "gamesbymason.com",
+     "published": "2026-11-29",
+     "comment": "作者把自制 Vulkan 引擎一天内移植到 macOS，一路的坑都记下来了。自己维护渲染层的人，能从这里判断 MoltenVK 这条路现在的实际成本。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "ef8e71e143c1",
+     "title": "Reimplementing game servers for fun and giggles (2023)",
+     "url": "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711",
+     "source": "media.ccc.de",
+     "published": "2026-11-29",
+     "comment": "2023 年 CCC 的演讲，讲怎么从客户端流量反推协议、重写已关服游戏的服务器。反过来读就是一份协议设计检查表——想让自己的游戏停运后还能被社区跑起来的，这是该提前想的事。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "raw": 189,
+  "drop_ledger_url": 0,
+  "drop_ledger_title": 2,
+  "merge_url": 4,
+  "merge_title": 2,
+  "kept": 181,
+  "out_of_window": 1308,
+  "excluded": 1,
+  "source_capped": 71,
+  "trimmed": 0,
+  "candidates": 110,
+  "failed_sources": [
+   "reddit r/gamedev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/gamedev/top/.rss?t=week&limit=25",
+   "reddit r/IndieDev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/IndieDev/top/.rss?t=week&limit=25",
+   "reddit r/Unity3D: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/Unity3D/top/.rss?t=week&limit=25"
+  ],
+  "picked": 25,
+  "bad_id": 0,
+  "dup_pick": 0,
+  "source_capped_pick": 0
+ },
+ "generated_at": "2026-11-30T10:25:27+08:00"
+}

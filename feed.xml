@@ -1,5 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 018 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/018.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/018.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>Unite Tokyo 把 Unity 7、ECS for All 和 Unity CLI 摆上了台面；GTA 6 首日 37.9 亿美元刷新所有娱乐品类纪录。但对我们更有用的是另一个小数字——Steam 新账号审核已经排到 47 天。
+<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 019 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/019.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/019.html</guid><pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate><description>本期最该动手的是 Unity CLI 那条：coding agent 现在能直接搜 Asset Store、从整包里单取 prefab、调 60+ AI 模型补缺素材，找资源这一步终于能并进 agent 循环。另外 Simon Willison 那篇「让模型写代码画图比用专用图像模型更好使」值得单独试一轮。
+🎮 Unity 官方与引擎
+· Access Asset Store and AI Generators using the Unity CLI
+· NanoGeo 2.3: GPU-driven virtualized geometry for Unity 6 (HDRP and URP), free Windows demo
+· Multiplayer Play Mode 3.0 Regression
+· CORTAO for URP (ambient occlusion, supports pc vr also)
+· Tearing through reality: The tech behind Hyper Visor on XREAL AURA
+🤖 AI × 游戏开发
+· Code-driven AI illustrations are more useful than images from dedicated image models
+· nexu-io/opengame：The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+· SessionGraph: Visualize all your coding agent sessions in one interactive graph
+· The Revolution vs The Renaissance — Thariq Shihipar, OpenAI
+· How Epic Is Rebuilding Game Development for AI
+· How to do AI Game Dev the RIGHT way!
+🛠 工具与开源
+· Release candidate: Godot 4.8 RC 1
+· erkamyaman/rea-games：Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.
+· EF Tools: 21 free browser-based tools for Blender artists
+· Create Expressive 2D Face Animations In Blender With Ease
+· Grab the Best Black Friday Deals on 3D Tools, Assets &amp; Courses
+· Breakdown: Designing Large-Scale Soviet-Era Architectural System for VR Game
+📊 独游与市场
+· &quot;This was unlike anything else we&#x27;ve ever seen before&quot; - but GTA 6&#x27;s success is limited by the console install base, and its future rests on PC
+· How do Steam fans think about playing - and switching - co-op games?
+· European studios are moving focus from ‘oversaturated’ mobile market to PC, says EGDF
+· Steam Marketing EXPERT on how to find SUCCESS in 2027!
+· What Went Wrong at Fortis Games?
+📝 技术长文
+· Designing for a Sense of Mystery and Wonder (2021)
+· I ported my Vulkan game engine to macOS in one day
+· Reimplementing game servers for fun and giggles (2023)</description></item><item><title>游戏开发周刊 第 018 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/018.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/018.html</guid><pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate><description>Unite Tokyo 把 Unity 7、ECS for All 和 Unity CLI 摆上了台面；GTA 6 首日 37.9 亿美元刷新所有娱乐品类纪录。但对我们更有用的是另一个小数字——Steam 新账号审核已经排到 47 天。
 🎮 Unity 官方与引擎
 · Unite Tokyo 2026 Keynote recap: Built for the speed of your ideas
 · New Unity Editor Software Terms changes Nov 17 2026
