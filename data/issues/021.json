@@ -1,0 +1,371 @@
+{
+ "no": 21,
+ "week": "2026-W51",
+ "date": "2026-12-14",
+ "range": [
+  "2026-12-08",
+  "2026-12-14"
+ ],
+ "intro": "本期头条是 Unity 6.7 LTS 落地（6.x 线最后一个 LTS，通往 Unity 7 的迁移起点）；另外两件要上心的事：GPT-6.3 Astra 在 3D/动画生成上的实测表现，以及 2027 年 2 月 Steam Next Fest 取消后冒出来的替代活动——发行日历要重排了。",
+ "sections": [
+  {
+   "key": "unity",
+   "title": "🎮 Unity 官方与引擎",
+   "items": [
+    {
+     "id": "f19ec2f6388b",
+     "title": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
+     "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+     "source": "unity.com",
+     "published": "2026-12-09",
+     "comment": "6.x 线的收官 LTS，官方自己定位成「通往 Unity 7 的桥」。新东西里 Project Auditor（静态性能审计）和 Unity CLI（脚本化资产与构建操作）对单人开发最实用，Surface Cache GI 和 Neural Texture Compression 要先查目标平台支持再上。打算迁 Unity 7 的，从这版起步成本最低。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Unity 6.7 is AWESOME! (and the future is even better!)",
+       "url": "https://www.youtube.com/watch?v=rFCX-liiqVs",
+       "source": "YouTube · Code Monkey"
+      },
+      {
+       "title": "Unity 6.7 Released — Don't Say It. Just Don't!",
+       "url": "https://www.youtube.com/watch?v=xm4gzwXcBlY",
+       "source": "YouTube · Gamefromscratch"
+      }
+     ]
+    },
+    {
+     "id": "2dc1f11127d8",
+     "title": "I built the same HUD in 7 Unity UI frameworks & benchmarked them. Here are the numbers",
+     "url": "https://discussions.unity.com/t/i-built-the-same-hud-in-7-unity-ui-frameworks-benchmarked-them-here-are-the-numbers/1744051",
+     "source": "discussions.unity.com",
+     "published": "2026-12-15",
+     "comment": "同一个连击计数 HUD 在 7 套 Unity UI 框架里各实现一遍，跑出同口径基准数字。选 uGUI 还是 UI Toolkit 平时全靠传言和立场，这是难得的横向实测，做 UI 密集型游戏前值得先看结论再动手。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "91c4658a9d24",
+     "title": "The hidden cost of a single asset reference",
+     "url": "https://discussions.unity.com/t/the-hidden-cost-of-a-single-asset-reference/1744042",
+     "source": "discussions.unity.com",
+     "published": "2026-12-15",
+     "comment": "官方拆一个真实案例：几十 GB 的大项目里，导入一个小资源偶尔要 30–40 秒，三次里中一次，根因是单个 asset reference 的连带开销。项目一大就卡导入的，这篇告诉你该去查什么，而不是继续怪硬盘。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "7009a7ddc7c1",
+     "title": "Cloud Behaviours are here!",
+     "url": "https://discussions.unity.com/t/cloud-behaviours-are-here/1743985",
+     "source": "discussions.unity.com",
+     "published": "2026-12-14",
+     "comment": "升到 Cloud Code 3.2.0 就能用，把服务端权威逻辑写成单个事件驱动的 C# 类。小团队做多人游戏又不想自己养 dedicated server 时，这条路省事不少，代价是绑在 Unity 云上。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "5b8da427ab78",
+     "title": "How Vespertales uses custom flood fill lighting in Unity",
+     "url": "https://unity.com/blog/vespertales-flood-fill-light",
+     "source": "unity.com",
+     "published": "2026-12-11",
+     "comment": "Nebli Games 讲他们给程序化生成世界写的 flood fill 光照，拿到了动态光和软阴影。烘焙 GI 在程序化/无限世界上根本用不了时，这类自定义光照传播是实际可行的第二条路。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "b2864731708d",
+     "title": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
+     "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+     "source": "unity.com",
+     "published": "2026-12-11",
+     "comment": "Unity 给的四套 AI agent 流程，用 Asset Transformer + Asset Manager + Pipeline Automation 自动做减面、格式转换这类资产前处理。思路可以抄进自己的本地管线，但原文这套栈要 Unity Cloud 订阅，独立开发者更可能拿脚本加生成工具复刻。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "🤖 AI × 游戏开发",
+   "items": [
+    {
+     "id": "b74696659abc",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "source": "simonwillison.net",
+     "published": "2026-12-13",
+     "comment": "Astra 开放 48 小时后，最让人意外的能力不是写代码而是 2D/3D 动画与建模，文章里是作者自己跑的实验而非官方演示。做 3D 资产和动画原型的，这条直接决定你下周要不要换工具。",
+     "daily": false,
+     "also": [
+      {
+       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+       "source": "latent.space"
+      },
+      {
+       "title": "Astra 6.3 is AWESOME for AI Game Dev!",
+       "url": "https://www.youtube.com/watch?v=AhRVSVxt3rM",
+       "source": "YouTube · Code Monkey"
+      }
+     ]
+    },
+    {
+     "id": "ea61ba989361",
+     "title": "[AINews] Nano Banana 3: Editability is All You Need",
+     "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+     "source": "latent.space",
+     "published": "2026-12-09",
+     "comment": "Google 生图模型的年度更新，这代的卖点是「可编辑性」——对同一张图反复定向修改，而不是重 roll 到满意。游戏美术要的恰恰是这个：角色或图标改一处，其余部分不要跟着变。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+       "url": "https://tldr.tech/ai/2026-12-09",
+       "source": "tldr.tech"
+      }
+     ]
+    },
+    {
+     "id": "dc38862eeec5",
+     "title": "cayden970207/nb3-pixel-character-craft：Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+     "source": "github.com",
+     "published": "2026-12-13",
+     "comment": "开源的 Nano Banana 3 Agent Skill，专做真像素（不是放大糊图）2D 角色 sprite：12 套风格起手模板、CC0 的两骨 IK 等角 8 向与俯视 4 向 mannequin、无损网格切分加自动镜像拼表。一周 1113 星，Claude Code 里挂上就能跑，2D 项目卡在角色表产能上的先拿它试。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "944abe96e805",
+     "title": "How AI Is Rewriting the Game Porting Playbook",
+     "url": "https://naavik.co/ai-gaming/how-ai-is-rewriting-the-game-porting-playbook/",
+     "source": "naavik.co",
+     "published": "2026-12-08",
+     "comment": "2026 年秋天满 X 飞的 AI 游戏 mashup，背后是 agentic decompilation——agent 自动反编译再重建。Naavik 从生意角度算这件事对移植/重制的冲击，顺带提醒：你自己的发行版也在同一个射程里。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "6457f95bda46",
+     "title": "Asked coding agents to record the problems while working, they recorded nothing",
+     "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+     "source": "deepsense.ai",
+     "published": "2026-12-08",
+     "comment": "作者要求 coding agent 一边干活一边记录遇到的障碍，结果一条都没记。重度用 agent 的人值得看这个阴性结果：agent 不会主动汇报它悄悄绕过去的坑，靠自省类指令基本指望不上，得用外部日志和 diff 去抓。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b5d5131c77c5",
+     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+     "url": "https://huggingface.co/blog/phonon-small",
+     "source": "huggingface.co",
+     "published": "2026-12-15",
+     "comment": "12 MB 到 22 MB 的文本转语音模型，小到可以直接打包进游戏本体。NPC 台词试听、无障碍朗读、本地化配音这些过去只能走云 API 的需求，现在能离线跑在玩家机器上。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Phonon TTS now speaks 15 languages",
+       "url": "https://huggingface.co/blog/phonon-15-languages",
+       "source": "huggingface.co"
+      }
+     ]
+    },
+    {
+     "id": "e6ffadc8720e",
+     "title": "AI usage & Steam games: this is what’ll happen next",
+     "url": "https://newsletter.gamediscover.co/p/ai-usage-and-steam-games-this-is",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-12-08",
+     "comment": "GameDiscoverCo 推演 Steam 的 AI 使用披露接下来会怎么变。你在商店页那个框勾不勾、措辞怎么写，直接影响评论区风向和发现流量，比隔岸看政策吵架有用得多。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "363e716bc177",
+     "title": "AI decompiler makes fresh claims about Clash Royale bots and Matchington Mansion monetisation",
+     "url": "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/",
+     "source": "mobilegamer.biz",
+     "published": "2026-12-15",
+     "comment": "AI 反编译扒出两件事：Clash Royale 把 bot 包装成真人对手，Matchington Mansion 的关卡围绕「差一点就赢」设计变现。道德另说，这两个手法本身是可复用的留存与付费设计；另一层意思是，你的发行版被扒开也只是时间问题。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "🛠 工具与开源",
+   "items": [
+    {
+     "id": "fe2571e89e73",
+     "title": "Godot 4.8 – Putting all the pieces together",
+     "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+     "source": "godotengine.org",
+     "published": "2026-12-10",
+     "comment": "4.8 正式版落地（RC 阶段本刊提过）。Unity 开发者至少值得扫一眼隔壁这代补齐了什么，真要拿它做 2D 小项目或工具链时心里有数。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Godot 4.8 RELEASED -- What's New?",
+       "url": "https://www.youtube.com/watch?v=9Xku5Y5IVk4",
+       "source": "YouTube · Gamefromscratch"
+      }
+     ]
+    },
+    {
+     "id": "dfe9ba406fd8",
+     "title": "Unreal Engine 5.9 Released with MASSIVE EULA Changes",
+     "url": "https://www.youtube.com/watch?v=XYNCOvoKK1I",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-10",
+     "comment": "5.9 本体是常规更新，真正要看的是同步改动的 EULA 条款。就算你完全不碰 UE，引擎商业条款的风向也会传导到 Unity 这边的定价和授权谈判。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "8c4b6b4ee747",
+     "title": "s&box Engine Going FREE - New Open Source C# Renderer!",
+     "url": "https://www.youtube.com/watch?v=dKVS-ZmGSDw",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-11",
+     "comment": "Facepunch 的 s&box 转免费，还开源了新的 C# 渲染器。对写惯 C# 的 Unity 开发者，这是少数不用换语言就能直接读渲染器源码的引擎样本。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "658f7886be99",
+     "title": "Blender After: an After Effects-style motion graphics add-on for Blender",
+     "url": "https://www.blendernation.com/2026/12/15/blender-after-an-after-effects-style-motion-graphics-add-on-for-blender/",
+     "source": "blendernation.com",
+     "published": "2026-12-15",
+     "comment": "把 After Effects 式的 motion graphics 工作区搬进 Blender：图层、形状、遮罩、特效，而且任意图层能丢回 3D 场景里（文字可以藏在物体后面）。做预告片、UI 动效和商店页素材的，省掉一次 Blender → AE 往返。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "16cd1017dab0",
+     "title": "Real Time Cloth Physics in 22KB — tinyNeDO",
+     "url": "https://www.youtube.com/watch?v=Mz8D_X9vunM",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-08",
+     "comment": "22 KB 的实时布料物理实现。体积小到能当学习材料整个读完，想自己写披风/旗帜而不是背一整套物理库进项目的，这是合适的起点。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📊 独游与市场",
+   "items": [
+    {
+     "id": "f6e97e178f82",
+     "title": "New games showcase Discovery Games Week to take place in February 2027",
+     "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+     "source": "gamesindustry.biz",
+     "published": "2026-12-14",
+     "comment": "2027 年 2 月的 Steam Next Fest 取消后留下的空档，由 Looking For Game、players.gg 和 MIX 合办的 Discovery Games Week 补上。本来把 demo 节奏对着 2 月 Next Fest 排的，现在就得重排发行日历。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b4804d189230",
+     "title": "My game was a SUCESS despite only selling 500 copies, why?",
+     "url": "https://www.youtube.com/watch?v=IdQ5M1649Wk",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-15",
+     "comment": "Code Monkey 拆自己一款只卖出 500 份的游戏为什么仍算成功。在「不爆就是失败」的氛围里，这种把成功标准和销量解耦的复盘，对决定下一个项目做多大、投多久有用。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b967b0c6990d",
+     "title": "Surveying which Steam games players gift, and why!",
+     "url": "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-12-11",
+     "comment": "GameDiscoverCo 调查了玩家在 Steam 上送什么游戏、为什么送——这个角度此前基本没人做过。年底促销期定价和写礼物向文案时，这是少有的一手数据。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "58564619facf",
+     "title": "Which new games ‘ruled’ The Game Awards in 2026?",
+     "url": "https://newsletter.gamediscover.co/p/which-new-games-ruled-the-game-awards",
+     "source": "newsletter.gamediscover.co",
+     "published": "2026-12-15",
+     "comment": "TGA 2026 的提名与获奖换算成实际关注度和销量的数据拆解。想知道一个提名到底值多少曝光的，看这里的数字，别靠感觉。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "f7ab46c475d0",
+     "title": "Updates to Developer, Publisher, and Franchise Sales On Steam",
+     "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696531338090514087",
+     "source": "steamcommunity.com",
+     "published": "2026-12-09",
+     "comment": "Steam 给创作者主页加了限时促销页，可以自己在主页上办发行商促销或系列促销。手里有两款以上游戏的，这是不用等官方大促就能自己攒一轮曝光的新开关。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "deep",
+   "title": "📝 技术长文",
+   "items": [
+    {
+     "id": "30e956ce610d",
+     "title": "Graphics Programming weekly - Issue 466 - December 6th, 2026",
+     "url": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-466/",
+     "source": "jendrikillner.com",
+     "published": "2026-12-06",
+     "comment": "这期开头是实时神经 hair G-buffer 抗锯齿：用轻量神经管线从欠采样的光栅输入重建发丝覆盖与切线，再做时空重建。头发走样是所有角色向项目的老大难，这类方案正在往能落地的方向挪。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Graphics Programming weekly - Issue 467 - December 13th, 2026",
+       "url": "https://www.jendrikillner.com/post/graphics-programming-weekly-issue-467/",
+       "source": "jendrikillner.com"
+      }
+     ]
+    },
+    {
+     "id": "96d241d2e2ba",
+     "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+     "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+     "source": "pointersgonewild.com",
+     "published": "2026-12-15",
+     "comment": "在解释型语言里把软件渲染 3D 跑出速度。不是让你拿去做产品，而是把光栅化管线从头到尾摊开看一遍——想清楚 GPU 到底在替你做什么，这是最便宜的一课。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "raw": 201,
+  "drop_ledger_url": 2,
+  "drop_ledger_title": 8,
+  "merge_url": 0,
+  "merge_title": 3,
+  "kept": 188,
+  "out_of_window": 1321,
+  "excluded": 3,
+  "source_capped": 76,
+  "trimmed": 0,
+  "candidates": 112,
+  "failed_sources": [
+   "reddit r/Unity3D: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/Unity3D/top/.rss?t=week&limit=25",
+   "reddit r/gamedev: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/gamedev/top/.rss?t=week&limit=25",
+   "reddit r/IndieDev: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/IndieDev/top/.rss?t=week&limit=25"
+  ],
+  "picked": 26,
+  "bad_id": 0,
+  "dup_pick": 0,
+  "source_capped_pick": 1
+ },
+ "generated_at": "2026-12-18T16:17:54+08:00"
+}
