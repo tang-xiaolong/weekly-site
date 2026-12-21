@@ -1,0 +1,307 @@
+{
+ "no": 22,
+ "week": "2026-W52",
+ "date": "2026-12-21",
+ "range": [
+  "2026-12-15",
+  "2026-12-21"
+ ],
+ "intro": "本周没有大版本发布，真正有料的是 AI 工作流的几份实账：十年老手 8 小时做出 Unity 原型的流程记录、手游公司拿前后数字说清 AI 到底提效多少、以及 Code Monkey 的一轮降温。另一头 Steam 在改促销与第三方活动机制，明年的发行节奏得重排。",
+ "sections": [
+  {
+   "key": "unity",
+   "title": "🎮 Unity 官方与引擎",
+   "items": [
+    {
+     "id": "45e74c591189",
+     "title": "uGUI Demo Samples is now on the Asset Store",
+     "url": "https://discussions.unity.com/t/ugui-demo-samples-is-now-on-the-asset-store/1744256",
+     "source": "discussions.unity.com",
+     "published": "2026-12-17",
+     "comment": "Unity 把 uGUI 的官方示例打包上了 Asset Store，讲 Canvas 怎么拆才不破批处理、EventSystem 如何判定点击落到哪个元素。uGUI 项目里这两处最容易踩坑，有官方样例比翻十年前的论坛帖子省事。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "87b4a35ba0e3",
+     "title": "[Open Source] I reduced texture memory by 50% using non-uniform UVs in Unity",
+     "url": "https://discussions.unity.com/t/open-source-i-reduced-texture-memory-by-50-using-non-uniform-uvs-in-unity/1744240",
+     "source": "discussions.unity.com",
+     "published": "2026-12-17",
+     "comment": "开源 Unity 编辑器工具，用非均匀 UV 让纹理的重要区域保留分辨率、其余逐渐降采样，作者在一款 2D 手游上省了 50% 纹理内存。移动端显存和包体吃紧的项目可以直接拿来试。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "663e97a0ac80",
+     "title": "Difficulty and balancing in video games: What to change",
+     "url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+     "source": "unity.com",
+     "published": "2026-12-17",
+     "comment": "把「太难」「太简单」拆成具体可调的杠杆，顺带教你怎么准确描述自己游戏到底哪里不对。平衡性反馈最怕玩家只会说手感不对，这篇给的是那套沟通词汇。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "dfb10a448008",
+     "title": "Unity locked me out of all my projects on December 6, despite being a years long Unity Pro user. No response. Completely unacceptable",
+     "url": "https://discussions.unity.com/t/unity-locked-me-out-of-all-my-projects-on-december-6-despite-being-a-years-long-unity-pro-user-no-response-completely-unacceptable/1744304",
+     "source": "discussions.unity.com",
+     "published": "2026-12-18",
+     "comment": "一位多年付费的 Unity Pro 用户因计费错误被暂停订阅，12 月 6 日起连 Personal 授权都激活不了、所有项目打不开，工单十余天无人回应。许可服务器是单点，手上留一份能离线打开的编辑器环境不算过虑。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "edc861840c28",
+     "title": "STOP rebuilding the same Systems in every game!",
+     "url": "https://www.youtube.com/shorts/47tigJ_YCk8",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-20",
+     "comment": "讲把每个新项目都要重写一遍的通用系统沉淀成自己的库。做过几个项目之后这是提速最明显的一件事，也是最容易一直拖着不做的。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "🤖 AI × 游戏开发",
+   "items": [
+    {
+     "id": "3a6bb0545a22",
+     "title": "Google releases an open-source tool that reduces coding agent token usage",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+     "source": "cloud.google.com",
+     "published": "2026-12-19",
+     "comment": "Google 开源了一个降低 coding agent token 用量的工具，HN 上 113 分讨论。按 token 计费的 agent 工作流里上下文裁剪直接等于成本，值得看它的做法能不能搬到自己的 Claude Code 流程上。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "10e61c4cc1dd",
+     "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+     "url": "https://unity.com/blog/elm-park-labs-vr-training",
+     "source": "unity.com",
+     "published": "2026-12-18",
+     "comment": "Elm Park Labs 用 AI 写 Unity 编辑器工具，让不懂 Unity 的领域专家直接改 VR 培训内容，同一套流程又用来加速 Quest 3 上的 AptiveXR。用 AI 生成编辑器工具把编辑权下放，这个模式在单人团队里同样成立——下放给未来的自己。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "82fbf0981b7c",
+     "title": "AI is helping puzzle specialist MAG take ‘more shots on goal’",
+     "url": "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal/",
+     "source": "mobilegamer.biz",
+     "published": "2026-12-16",
+     "comment": "益智手游公司 MAG 的 CEO 给出了具体数字：以前一年出 5 到 6 个新概念就算快，2026 年第四季度单季就有 6 款新游进入测试。AI 提效的说法满天飞，带前后对比数字的极少。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "c24f009b88e8",
+     "title": "Why AI Game Dev is less of a revolution than it seems",
+     "url": "https://www.youtube.com/watch?v=6cT04NZPezc",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-19",
+     "comment": "Code Monkey 给 AI 游戏开发降温的一期，和他本周另外两期（AI 只是工具、教程如何适应 AI 时代）是一组。他自己天天在用 AI，这类冷静判断比两极化的论战更有参考价值。",
+     "daily": false,
+     "also": [
+      {
+       "title": "AI is just a TOOL! Your skills matter!",
+       "url": "https://www.youtube.com/shorts/U1ovXMLRLsg",
+       "source": "YouTube · Code Monkey"
+      },
+      {
+       "title": "How I'm adapting my tutorials to the AI age",
+       "url": "https://www.youtube.com/shorts/kZrBJeGBVfo",
+       "source": "YouTube · Code Monkey"
+      }
+     ]
+    },
+    {
+     "id": "9b54c7eb41b0",
+     "title": "Reflecting on 2026 Predictions for AI in Games | 16/12/26",
+     "url": "https://www.aiandgames.com/p/reflecting-on-2026-predictions-for",
+     "source": "aiandgames.com",
+     "published": "2026-12-16",
+     "comment": "Tommy Thompson 回头核对自己年初对 2026 年游戏 AI 的预测，自评大体命中。预测复盘比预测本身有用，能看出哪些能力真落了地、哪些还停在演示阶段。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "611a85df2869",
+     "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
+     "url": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+     "source": "gamesindustry.biz",
+     "published": "2026-12-18",
+     "comment": "Paradox 把生成式 AI 的使用定性为公司方向而非个人选择，等于强制全员采用。和上面 MAG 自发摸索出的提效路径对照着看，会更清楚这股压力从哪来。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "🛠 工具与开源",
+   "items": [
+    {
+     "id": "f3a7cc6be292",
+     "title": "voyager-so/physika：Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
+     "url": "https://github.com/voyager-so/physika",
+     "source": "github.com",
+     "published": "2026-12-16",
+     "comment": "给 Blender 的刚体与破碎物理引擎，号称比自带 bake 快 15 倍且结果更正确，C++ 实现，本周新仓已 578 星。破碎动画的烘焙时间一直是迭代瓶颈，不过新仓加上「for AI agents」的定位，先当实验品试。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "fa4b6f964114",
+     "title": "Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes",
+     "url": "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes/",
+     "source": "blendernation.com",
+     "published": "2026-12-20",
+     "comment": "免费开源的 Blender 运动设计插件，1.0 补上了粒子、动力学和体积，需要 Blender 5.2 以上。做游戏宣传片和 UI 动效时，有一套现成的运动设计布局能省掉自己从零搭节点。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "c46f1ad4093e",
+     "title": "Free Blender Modeling Coach adds English lessons and in-viewport feedback",
+     "url": "https://www.blendernation.com/2026/12/20/free-blender-modeling-coach-adds-english-lessons-and-in-viewport-feedback/",
+     "source": "blendernation.com",
+     "published": "2026-12-20",
+     "comment": "开源 Blender 扩展，带免费入门课程，并在视口里按规则检查你做出来的模型是否满足本课要求、给出具体修改提示，现在加了英文课。自学建模最缺的就是有人看一眼告诉你哪里不对。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "e47ebb781fd2",
+     "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+     "url": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
+     "source": "blendernation.com",
+     "published": "2026-12-19",
+     "comment": "两条 LTS 线的维护版，只修 bug，没有新功能。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "1ec05ebfa9bb",
+     "title": "Awesome FREE GameDev Asset Giveaways! [Dec 15 - Dec 29]",
+     "url": "https://www.youtube.com/watch?v=rnu9iscspL8",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-15",
+     "comment": "12 月 15 日到 29 日的免费游戏开发资产领取汇总，有领取窗口，过期就没了。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "6c62c0c4845f",
+     "title": "A One-of-a-Kind 3D & Animation App — Houdini Meets C#!",
+     "url": "https://www.youtube.com/watch?v=dx5l4V2OUlo",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-17",
+     "comment": "一款对标 Houdini 的程序化 3D 与动画应用，脚本层用 C# 而不是 VEX 或 Python。程序化生成工具的语言门槛一直劝退 Unity 开发者，这是少见的低门槛入口。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📊 独游与市场",
+   "items": [
+    {
+     "id": "582f68e7d1bb",
+     "title": "Third-Party Events on Steam",
+     "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830",
+     "source": "steamcommunity.com",
+     "published": "2026-12-18",
+     "comment": "Steam 官方说明促销机制的改动：首页更个性化之后，他们在放开第三方活动的参展通道，让更多游戏拿到推荐位。配合 Next Fest 的调整一起看，这直接决定明年怎么排发行和曝光节奏。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "6f310109abf9",
+     "title": "How you can estimate lifetime revenue from launch sales",
+     "url": "https://www.youtube.com/shorts/zsLngpYjvWo",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-19",
+     "comment": "讲怎么从首发销量推算一款游戏的生命周期总收入。立项评估和谈发行都要用到这个数，手里有一套能自己复现的算法，比听别人说大概乘以几靠谱得多。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "4f229a96ade3",
+     "title": "GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data",
+     "url": "https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data",
+     "source": "gamesindustry.biz",
+     "published": "2026-12-18",
+     "comment": "发售三周后 GTA 6 仍占其玩家总游戏时长的 55%，整体时长回落 39%，竞品只抢回很小一部分。这个注意力黑洞还要持续数月，明年初的发行档期往哪躲，这组数据是依据。",
+     "daily": true,
+     "also": [
+      {
+       "title": "GTA 6 stole the most players from Minecraft",
+       "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+       "source": "gamesindustry.biz"
+      },
+      {
+       "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+       "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+       "source": "gamesindustry.biz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "deep",
+   "title": "📝 技术长文",
+   "items": [
+    {
+     "id": "037d938a8726",
+     "title": "Blender LineArt optimizations",
+     "url": "https://aras-p.info/blog/2026/12/16/Blender-LineArt-optimizations/",
+     "source": "aras-p.info",
+     "published": "2026-12-16",
+     "comment": "Aras Pranckevičius（前 Unity 图形首席）记录自己给 Blender LineArt 做性能优化的全过程。他的优化文章一贯是「怎么定位瓶颈」的教材，跟用什么引擎无关也能学到方法。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "001cb2222dbd",
+     "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+     "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+     "source": "YouTube · Lobsters: games - Game design and study",
+     "published": "2026-12-17",
+     "comment": "Hundred Rabbits 的 Devine Lu Linvega 在 Øredev 2026 的演讲。他们那套极简自制工具链（Orca、Uxn）是「十年后还跑得起来」这条路线的极端样本，年末正好拿来对照一下，自己的工具链里有多少明年还在。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "raw": 210,
+  "drop_ledger_url": 11,
+  "drop_ledger_title": 8,
+  "merge_url": 1,
+  "merge_title": 2,
+  "kept": 188,
+  "out_of_window": 466,
+  "excluded": 2,
+  "source_capped": 77,
+  "trimmed": 0,
+  "candidates": 111,
+  "failed_sources": [
+   "reddit r/gamedev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/gamedev/top/.rss?t=week&limit=25",
+   "reddit r/IndieDev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/IndieDev/top/.rss?t=week&limit=25",
+   "reddit r/Unity3D: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/Unity3D/top/.rss?t=week&limit=25"
+  ],
+  "picked": 22,
+  "bad_id": 0,
+  "dup_pick": 0,
+  "source_capped_pick": 2
+ },
+ "generated_at": "2026-12-21T10:25:17+08:00"
+}

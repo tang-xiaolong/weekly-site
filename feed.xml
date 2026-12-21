@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 021 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/021.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/021.html</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate><description>本期头条是 Unity 6.7 LTS 落地（6.x 线最后一个 LTS，通往 Unity 7 的迁移起点）；另外两件要上心的事：GPT-6.3 Astra 在 3D/动画生成上的实测表现，以及 2027 年 2 月 Steam Next Fest 取消后冒出来的替代活动——发行日历要重排了。
+<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 022 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/022.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/022.html</guid><pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate><description>本周没有大版本发布，真正有料的是 AI 工作流的几份实账：十年老手 8 小时做出 Unity 原型的流程记录、手游公司拿前后数字说清 AI 到底提效多少、以及 Code Monkey 的一轮降温。另一头 Steam 在改促销与第三方活动机制，明年的发行节奏得重排。
+🎮 Unity 官方与引擎
+· uGUI Demo Samples is now on the Asset Store
+· [Open Source] I reduced texture memory by 50% using non-uniform UVs in Unity
+· Difficulty and balancing in video games: What to change
+· Unity locked me out of all my projects on December 6, despite being a years long Unity Pro user. No response. Completely unacceptable
+· STOP rebuilding the same Systems in every game!
+🤖 AI × 游戏开发
+· Google releases an open-source tool that reduces coding agent token usage
+· How Elm Park Labs used AI to put experts in charge of VR training
+· AI is helping puzzle specialist MAG take ‘more shots on goal’
+· Why AI Game Dev is less of a revolution than it seems
+· Reflecting on 2026 Predictions for AI in Games | 16/12/26
+· Paradox Interactive reportedly makes generative AI &quot;a company direction, not a personal choice&quot; with new policy mandating its use
+🛠 工具与开源
+· voyager-so/physika：Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake
+· Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes
+· Free Blender Modeling Coach adds English lessons and in-viewport feedback
+· Blender 5.2.6 LTS and 4.5.18 LTS released
+· Awesome FREE GameDev Asset Giveaways! [Dec 15 - Dec 29]
+· A One-of-a-Kind 3D &amp; Animation App — Houdini Meets C#!
+📊 独游与市场
+· Third-Party Events on Steam
+· How you can estimate lifetime revenue from launch sales
+· GTA 6 still accounts for 55% of players&#x27; gaming time three weeks after launch, according to new data
+📝 技术长文
+· Blender LineArt optimizations
+· Devine Lu Linvega - Computers in Amber | Øredev 2026</description></item><item><title>游戏开发周刊 第 021 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/021.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/021.html</guid><pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate><description>本期头条是 Unity 6.7 LTS 落地（6.x 线最后一个 LTS，通往 Unity 7 的迁移起点）；另外两件要上心的事：GPT-6.3 Astra 在 3D/动画生成上的实测表现，以及 2027 年 2 月 Steam Next Fest 取消后冒出来的替代活动——发行日历要重排了。
 🎮 Unity 官方与引擎
 · Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7
 · I built the same HUD in 7 Unity UI frameworks &amp; benchmarked them. Here are the numbers
