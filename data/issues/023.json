@@ -1,0 +1,277 @@
+{
+ "no": 23,
+ "week": "2026-W53",
+ "date": "2026-12-28",
+ "range": [
+  "2026-12-22",
+  "2026-12-28"
+ ],
+ "intro": "圣诞周的候选大半是年终盘点，真正能立刻动手的只有一条：UnityLab 用免费 MCP server + 0.15 秒 C# 热重载，把 AI 在 Unity 里改代码最慢的那段等待砍掉了。另一条值得留意的是 Opus 5.6 落地，单位任务成本降了约一个数量级。",
+ "sections": [
+  {
+   "key": "unity",
+   "title": "🎮 Unity 官方与引擎",
+   "items": [
+    {
+     "id": "696f470679fc",
+     "title": "Unity 6.7 and Unity 7 UI Toolkit Component API/RegisterCallbackAttributes and more examples",
+     "url": "https://discussions.unity.com/t/unity-6-7-and-unity-7-ui-toolkit-component-api-registercallbackattributes-and-more-examples/1744814",
+     "source": "discussions.unity.com",
+     "published": "2026-12-24",
+     "comment": "Unity 6.7 / Unity 7 的 UI Toolkit 组件化 API（RegisterCallbackAttributes 等）需要在 Project Settings → UI Toolkit → UI Components 里手动打开，部分 6.7 版本默认是关的。照文档写了代码却不生效，多半就是这个开关；帖子附了完整 API 和示例。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "ac52cee75ec9",
+     "title": "Can we please have an AI toggle?",
+     "url": "https://discussions.unity.com/t/can-we-please-have-an-ai-toggle/1744707",
+     "source": "discussions.unity.com",
+     "published": "2026-12-23",
+     "comment": "Asset Store 上带 AI 披露标记的资产按天增长，而你一旦用了，Steam 页面就得跟着披露，商店却没有任何过滤开关。在 Unity 加上筛选之前，采购前逐个翻披露声明是唯一的办法。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "b354e1d5f58b",
+     "title": "Asset Store license revoked out of nowhere..? What?",
+     "url": "https://discussions.unity.com/t/asset-store-license-revoked-out-of-nowhere-what/1744700",
+     "source": "discussions.unity.com",
+     "published": "2026-12-23",
+     "comment": "开发中途 Asset Store 许可被无预警吊销，13 人跟帖。继 12 月初的账号锁定之后又一起，提醒把买来的包在本地留一份导出，别把线上许可校验当成稳定依赖。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "🤖 AI × 游戏开发",
+   "items": [
+    {
+     "id": "04cec51922ff",
+     "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+     "source": "latent.space",
+     "published": "2026-12-22",
+     "comment": "Opus 5.6 与 Sonnet 5.6 同时发布，比榜单第一更重要的是单位任务成本降了约一个数量级——长上下文跑整仓重构这类以前算不过账的用法开始成立。同期的 #DeClaude 争议是开发者对预训练安全措施的反弹。",
+     "daily": true,
+     "also": [
+      {
+       "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+       "url": "https://tldr.tech/ai/2026-12-22",
+       "source": "tldr.tech"
+      }
+     ]
+    },
+    {
+     "id": "249a4e868a54",
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "source": "simonwillison.net",
+     "published": "2026-12-26",
+     "comment": "Anthropic 自己的 Sholto Douglas 承认 5.6「对规则、法律和护栏过于偏执」，是内部生产力的头号阻碍。你在无头管道里撞上它莫名拒绝执行，不是你的 prompt 写坏了。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "f6caa9d0ccf9",
+     "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+     "url": "https://latent.space/p/openai-agentic-modes/",
+     "source": "latent.space",
+     "published": "2026-12-23",
+     "comment": "OpenAI 开发者体验负责人讲 persistent mode、Skydive、Dots 三种新交互模式的用法。agentic coding 正从一问一答转向常驻会话，提示词组织和任务拆分方式都要跟着变。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "2be57684dac8",
+     "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+     "url": "https://latent.space/p/greptile/",
+     "source": "latent.space",
+     "published": "2026-12-24",
+     "comment": "Greptile 的客户在团队自己敢之前，就先授权 bot 直接合并 PR 了。单人项目没有同事做 code review，这集值得听的是他们列出的 bot 具体会在哪些地方出错、边界划在哪。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "7ce385f2fde5",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "source": "simonwillison.net",
+     "published": "2026-12-27",
+     "comment": "Simon Willison 的观察：重度依赖 coding agent 之后，他对技术债的容忍度大幅下降——以前愿意欠的账，现在让 agent 顺手还掉更划算。这会直接改你「先凑合」还是「现在重构」的判断阈值。",
+     "daily": true,
+     "also": []
+    },
+    {
+     "id": "ba7e3c3de5b5",
+     "title": "Ask HN: How are you staying sane with Agentic coding?",
+     "url": "https://news.ycombinator.com/item?id=51028081",
+     "source": "news.ycombinator.com",
+     "published": "2026-12-23",
+     "comment": "HN 上一位自认过去是强工程师的人提问：重度用 agent 之后怎么保住原本的能力。跟帖难得不在吹产能，适合在你也开始怀疑自己还会不会写代码的时候读。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "title": "🛠 工具与开源",
+   "items": [
+    {
+     "id": "f04e57b4d2c1",
+     "title": "Write Shaders in Pure C#! Meet Yotsuba Shader",
+     "url": "https://www.youtube.com/watch?v=4ttfAkO_NeM",
+     "source": "YouTube · Gamefromscratch",
+     "published": "2026-12-23",
+     "comment": "Yotsuba Shader 让你用纯 C# 写 shader。对 C# 熟、HLSL 生疏的人，省掉的是语言切换成本和 shader 编译链路上的猜谜。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "630c8aa4c100",
+     "title": "TOP 10 NEW Systems and Tools DECEMBER 2026! | Unity Asset Store",
+     "url": "https://www.youtube.com/watch?v=sjPQdhZ1C-U",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-25",
+     "comment": "Asset Store 12 月新上的 10 个系统与工具盘点。当每月一次的货架巡检用，看看有没有现成轮子能替掉你正打算自己写的那套。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "2e397cd3a3ed",
+     "title": "Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings",
+     "url": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/",
+     "source": "blendernation.com",
+     "published": "2026-12-27",
+     "comment": "Blender 插件 Orthographic Plotter，把正交相机精确对齐到等距 / 二等角 / 三等角图纸。做 2.5D 或等距风格时，这是让手绘参考和 3D 渲染真正对上的那一步。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "3b7dec04bee7",
+     "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+     "url": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/",
+     "source": "blendernation.com",
+     "published": "2026-12-26",
+     "comment": "用 Geometry Nodes 从网格直接算真实曲率数据喂给材质，Eevee 和 Cycles 下结果一致。相比烘一张曲率贴图，这条路换渲染器时不用重做。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "28ceb255ca7b",
+     "title": "2026 Recap: The Biggest 3D Software Releases & New Tools",
+     "url": "https://80.lv/articles/2026-recap-the-biggest-3d-software-releases-new-tools/",
+     "source": "80.lv",
+     "published": "2026-12-24",
+     "comment": "2026 年 3D 软件与新工具的年度盘点，用来补过去一年漏掉的工具链更新，比一条条翻发布说明快。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "market",
+   "title": "📊 独游与市场",
+   "items": [
+    {
+     "id": "b2a6e4030bab",
+     "title": "How Steamworks ACTUALLY works!",
+     "url": "https://www.youtube.com/watch?v=rqXBfNmrJy8",
+     "source": "YouTube · Code Monkey",
+     "published": "2026-12-26",
+     "comment": "Steamworks 实际是怎么运转的——成就、云存档、这些东西背后的机制讲得比官方文档直白。自己接 Steam 发行前看一遍，能少踩几个上线前夜才暴露的坑。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "f8b2c410120f",
+     "title": "GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review",
+     "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+     "source": "gamesindustry.biz",
+     "published": "2026-12-22",
+     "comment": "GamesIndustry 的年度数字汇总，全球市场规模 2169 亿美元，GTA 6 是 2026 最大作品。拿它当跟发行商谈或自己做市场判断时的引用底本。",
+     "daily": false,
+     "also": [
+      {
+       "title": "Global Games Market Value Stands at $216.9B, GTA 6 Is the Biggest Title of 2026 & More",
+       "url": "https://80.lv/articles/global-games-market-value-stands-at-usd216-9b-gta-6-is-the-biggest-title-of-2026-more/",
+       "source": "80.lv"
+      }
+     ]
+    },
+    {
+     "id": "8120c6cbbd09",
+     "title": "Roblox has quietly published five standalone mobile games",
+     "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/",
+     "source": "mobilegamer.biz",
+     "published": "2026-12-22",
+     "comment": "Roblox 没发公告，悄悄把 Cook King、Drifters、Nemesis、Starforged、Swarm Rush 五款游戏单独上架 Google Play（只有 Nemesis 进了 App Store）。平台开始把自家 UGC 热门拆成独立手游，同品类的独立作品以后要在商店里跟它们正面碰。",
+     "daily": true,
+     "also": []
+    }
+   ]
+  },
+  {
+   "key": "deep",
+   "title": "📝 技术长文",
+   "items": [
+    {
+     "id": "6395153d4bb2",
+     "title": "Endings and Beginnings",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+     "source": "simonwillison.net",
+     "published": "2026-12-27",
+     "comment": "Armin Ronacher 的年终复盘：agentic engineering 现在走到哪、接下来还缺什么。他提出的一个问题值得想——选择不进这个场的人，正在被落下多远。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "3ad5566717a9",
+     "title": "So, I rewrote my game in C3",
+     "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+     "source": "YouTube · Lobsters: games - Game design and study",
+     "published": "2026-12-23",
+     "comment": "一位开发者把自己的游戏整个用 C3 重写了的记录。不是劝你换语言，而是难得能看到一次完整重写的代价和收益都摊开来算。",
+     "daily": false,
+     "also": []
+    },
+    {
+     "id": "deb2c1e90ec8",
+     "title": "Dev Mystery Hunt",
+     "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+     "source": "YouTube · Lobsters: games - Game design and study",
+     "published": "2026-12-25",
+     "comment": "八道设在复古 MMO 世界里的编程谜题，任意语言都能解，难度刻意做得轻松。假期拿来热手，比刷教程有意思。",
+     "daily": false,
+     "also": []
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "raw": 144,
+  "drop_ledger_url": 1,
+  "drop_ledger_title": 6,
+  "merge_url": 1,
+  "merge_title": 1,
+  "kept": 135,
+  "out_of_window": 531,
+  "excluded": 1,
+  "source_capped": 48,
+  "trimmed": 0,
+  "candidates": 87,
+  "failed_sources": [
+   "reddit r/IndieDev: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/IndieDev/top/.rss?t=week&limit=25",
+   "reddit r/Unity3D: HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/Unity3D/top/.rss?t=week&limit=25",
+   "reddit r/gamedev: HTTPError: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/gamedev/top/.rss?t=week&limit=25"
+  ],
+  "picked": 20,
+  "bad_id": 0,
+  "dup_pick": 0,
+  "source_capped_pick": 2
+ },
+ "generated_at": "2026-12-28T10:25:13+08:00"
+}

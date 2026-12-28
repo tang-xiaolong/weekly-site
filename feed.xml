@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 022 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/022.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/022.html</guid><pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate><description>本周没有大版本发布，真正有料的是 AI 工作流的几份实账：十年老手 8 小时做出 Unity 原型的流程记录、手游公司拿前后数字说清 AI 到底提效多少、以及 Code Monkey 的一轮降温。另一头 Steam 在改促销与第三方活动机制，明年的发行节奏得重排。
+<rss version="2.0"><channel><title>游戏开发周刊</title><link>https://tang-xiaolong.github.io/weekly-site</link><description>Unity / AI 工作流 / 独立游戏市场 · 每周一期</description><language>zh-cn</language><item><title>游戏开发周刊 第 023 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/023.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/023.html</guid><pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate><description>圣诞周的候选大半是年终盘点，真正能立刻动手的只有一条：UnityLab 用免费 MCP server + 0.15 秒 C# 热重载，把 AI 在 Unity 里改代码最慢的那段等待砍掉了。另一条值得留意的是 Opus 5.6 落地，单位任务成本降了约一个数量级。
+🎮 Unity 官方与引擎
+· Unity 6.7 and Unity 7 UI Toolkit Component API/RegisterCallbackAttributes and more examples
+· Can we please have an AI toggle?
+· Asset Store license revoked out of nowhere..? What?
+🤖 AI × 游戏开发
+· [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy
+· Quoting Sholto Douglas, Anthropic
+· OpenAI Best Practices for Persistent Mode, Skydive and Dots
+· The Death of Human Code Review? — Greptile CEO Daksh Gupta
+· You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival
+· Ask HN: How are you staying sane with Agentic coding?
+🛠 工具与开源
+· Write Shaders in Pure C#! Meet Yotsuba Shader
+· TOP 10 NEW Systems and Tools DECEMBER 2026! | Unity Asset Store
+· Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings
+· Real Curvature in Blender Eevee (Geometry Nodes)
+· 2026 Recap: The Biggest 3D Software Releases &amp; New Tools
+📊 独游与市场
+· How Steamworks ACTUALLY works!
+· GamesIndustry.biz presents... the Year In Numbers 2026 | Year in Review
+· Roblox has quietly published five standalone mobile games
+📝 技术长文
+· Endings and Beginnings
+· So, I rewrote my game in C3
+· Dev Mystery Hunt</description></item><item><title>游戏开发周刊 第 022 期</title><link>https://tang-xiaolong.github.io/weekly-site/issues/022.html</link><guid isPermaLink="true">https://tang-xiaolong.github.io/weekly-site/issues/022.html</guid><pubDate>Mon, 21 Dec 2026 08:00:00 +0800</pubDate><description>本周没有大版本发布，真正有料的是 AI 工作流的几份实账：十年老手 8 小时做出 Unity 原型的流程记录、手游公司拿前后数字说清 AI 到底提效多少、以及 Code Monkey 的一轮降温。另一头 Steam 在改促销与第三方活动机制，明年的发行节奏得重排。
 🎮 Unity 官方与引擎
 · uGUI Demo Samples is now on the Asset Store
 · [Open Source] I reduced texture memory by 50% using non-uniform UVs in Unity
